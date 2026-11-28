@@ -1,0 +1,15 @@
+{
+  "kind": "beehive.workspace-team",
+  "version": 1,
+  "workspace_alias": "intern_debug_repo",
+  "name": "citest_j0024_0f36405fd015",
+  "status": "active",
+  "team_lead": "citest_j0024_0f36405fd015_lead",
+  "workers": [
+    "citest_j0024_0f36405fd015_worker_1",
+    "citest_j0024_0f36405fd015_worker_2"
+  ],
+  "created_at": "2026-11-28T22:16:26+00:00",
+  "updated_at": "2026-11-28T22:16:26+00:00",
+  "generation": 1
+}
