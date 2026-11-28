@@ -3,3 +3,5 @@
 <!-- METADATA:SESSION=0 -->
 
 Task created for the observer marker-file change.
+
+Session 1: accepted by the assigned Worker and opened the review delivery.
