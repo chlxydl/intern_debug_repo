@@ -1,12 +1,14 @@
 # citest_j0002_worker_fe91140ed79e - 状态
 
-<!-- METADATA:STATUS=Working,TASK=task_j0002_fe91140ed79e,PR=https://github.com/chlxydl/intern_debug_repo/pull/244 -->
+<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_j0002_worker_fe91140ed79e |
-| Status | Working |
-| Current Task | task_j0002_fe91140ed79e |
-| PR | https://github.com/chlxydl/intern_debug_repo/pull/244 |
+| Status | Idle |
+| Current Task |  |
+| PR | N/A |
 
 ## 最近进展
+
+task_j0002_fe91140ed79e 已合并并完成收口，Worker 恢复 Idle，可接受下一项工作。
