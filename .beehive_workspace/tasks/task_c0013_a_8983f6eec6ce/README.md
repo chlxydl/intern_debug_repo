@@ -1,6 +1,6 @@
 # task_c0013_a_8983f6eec6ce
 
-<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_c0013_main_8983f6eec6ce -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_c0013_main_8983f6eec6ce -->
 
 ## Task Description
 
