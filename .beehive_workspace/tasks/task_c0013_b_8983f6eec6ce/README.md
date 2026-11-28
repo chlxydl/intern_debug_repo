@@ -1,0 +1,13 @@
+# task_c0013_b_8983f6eec6ce
+
+<!-- METADATA:STATUS=Open,ASSIGNEE=citest_c0013_main_8983f6eec6ce -->
+
+## Task Description
+
+Add artifact file c0013_b_8983f6eec6ce.txt with specific content for C0013 cycle b.
+
+## Requirements
+
+- Create file: c0013_b_8983f6eec6ce.txt
+- Content: exactly BEEHIVE_CI_C0013_ARTIFACT_B_8983F6EEC6CE
+- Deliver for review before integration
