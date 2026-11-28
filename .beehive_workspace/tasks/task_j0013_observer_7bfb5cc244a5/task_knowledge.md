@@ -1,6 +1,6 @@
 # task_j0013_observer_7bfb5cc244a5 - Knowledge
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=2 -->
 
 ## Constraints
 
@@ -12,3 +12,8 @@
 
 - Branch: `citest_j0013_observer_7bfb5cc244a5/task_j0013_observer_7bfb5cc244a5`
 - Pull request: https://github.com/chlxydl/intern_debug_repo/pull/251
+
+## Verification
+
+- The delivery file is committed on `task_j0013_observer_7bfb5cc244a5` and has been byte-verified.
+- Pull request https://github.com/chlxydl/intern_debug_repo/pull/251 is OPEN and awaits review.
