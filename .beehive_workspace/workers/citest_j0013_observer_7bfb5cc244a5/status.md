@@ -1,6 +1,6 @@
 # citest_j0013_observer_7bfb5cc244a5 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR= -->
+<!-- METADATA:STATUS=Working,TASK=task_j0013_observer_7bfb5cc244a5,PR=https://github.com/chlxydl/intern_debug_repo/pull/251 -->
 
 | 字段 | 值 |
 |------|-----|
