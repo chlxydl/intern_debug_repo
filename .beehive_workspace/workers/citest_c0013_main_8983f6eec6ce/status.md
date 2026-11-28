@@ -12,3 +12,4 @@
 ## Recent Progress
 
 - 2026-11-28: Accepted task_c0013_b_8983f6eec6ce; PR #241 created (OPEN).
+- 2026-11-28 Session 2: Working checkpoint; re-verified artifact and PR #241 (OPEN); no product change.
