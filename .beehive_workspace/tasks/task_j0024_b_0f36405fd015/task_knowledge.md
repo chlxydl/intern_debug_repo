@@ -1,5 +1,0 @@
-# J0024 B task knowledge
-
-<!-- METADATA:SESSION=0 -->
-
-The worker owns only `j0024-b-0f36405fd015.txt`. Completion requires the file to contain the required task marker and to be reported for review without integration.
