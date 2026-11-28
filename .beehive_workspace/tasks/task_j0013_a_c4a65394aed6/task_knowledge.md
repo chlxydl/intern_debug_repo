@@ -5,3 +5,5 @@
 No prior task knowledge.
 
 The task is in progress on its review branch.
+
+The requested artifact is present at the repository root with exact byte content.
