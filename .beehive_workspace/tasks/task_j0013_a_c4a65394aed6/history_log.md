@@ -3,3 +3,5 @@
 <!-- METADATA:SESSION=0 -->
 
 Task created for cycle a.
+
+Acceptance recorded.
