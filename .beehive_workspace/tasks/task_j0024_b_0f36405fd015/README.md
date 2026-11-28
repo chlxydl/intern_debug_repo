@@ -1,6 +1,6 @@
 # J0024 B business delivery
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_j0024_0f36405fd015_worker_2 -->
+<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_j0024_0f36405fd015_worker_2 -->
 
 ## Task
 
