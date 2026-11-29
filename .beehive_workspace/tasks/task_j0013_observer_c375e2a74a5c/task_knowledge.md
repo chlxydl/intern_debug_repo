@@ -1,6 +1,6 @@
 # task_j0013_observer_c375e2a74a5c knowledge
 
-<!-- METADATA:SESSION=2 -->
+<!-- METADATA:SESSION=3 -->
 
 ## Contract
 
@@ -12,3 +12,4 @@
 - Delivery: PR #266 is open and not merged; review and integration remain pending explicit approval.
 - Session 1 checkpoint: branch and PR remain review-ready; task stays Working.
 - Session 2 checkpoint: branch and PR remain review-ready; task stays Working.
+- Handoff: PR #266 squash-merged into `master`; the task is Completed and the Worker returned to Idle after integrated-state verification.
