@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-- Session 1 已复核 Pull Request 261 保持 OPEN，远端交付提交和 marker 校验通过，交付可审查。
+- Session 2 已完成交付回报修复，远端提交、marker 与 PR 261 OPEN 状态复核通过。
