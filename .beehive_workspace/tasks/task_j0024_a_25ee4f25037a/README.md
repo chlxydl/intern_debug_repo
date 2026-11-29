@@ -1,6 +1,6 @@
 # task_j0024_a_25ee4f25037a
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_j0024_25ee4f25037a_worker_1 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_j0024_25ee4f25037a_worker_1 -->
 
 ## 任务
 
