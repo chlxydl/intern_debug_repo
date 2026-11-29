@@ -1,12 +1,14 @@
 # citest_j0013_observer_4c44210dd31b - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR= -->
+<!-- METADATA:STATUS=Working,TASK=task_j0013_observer_4c44210dd31b,PR=https://github.com/chlxydl/intern_debug_repo/pull/272 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_j0013_observer_4c44210dd31b |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_j0013_observer_4c44210dd31b |
+| PR | https://github.com/chlxydl/intern_debug_repo/pull/272 |
 
 ## 最近进展
+
+- 2026-11-29: Accepted the observer-anchor task and opened PR #272 for review.

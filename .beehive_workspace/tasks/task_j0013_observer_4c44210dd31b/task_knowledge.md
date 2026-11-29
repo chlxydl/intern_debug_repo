@@ -10,3 +10,4 @@
 ## Execution
 
 - Branch: `citest_j0013_observer_4c44210dd31b/task_j0013_observer_4c44210dd31b`
+- Pull request: https://github.com/chlxydl/intern_debug_repo/pull/272
