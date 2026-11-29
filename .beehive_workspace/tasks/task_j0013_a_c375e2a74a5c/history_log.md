@@ -8,3 +8,8 @@ The task was created and assigned to `citest_j0013_main_c375e2a74a5c`.
 
 - Accepted on branch `citest_j0013_main_c375e2a74a5c/task_j0013_a_c375e2a74a5c`.
 - Opened PR #267 targeting `master`.
+
+## Review-ready delivery
+
+- Added `j0013_a_c375e2a74a5c.txt` and verified it as a regular non-symlink file with the exact 41-byte newline-terminated content.
+- Pushed the review-ready delivery to PR #267 without merge or other integration.
