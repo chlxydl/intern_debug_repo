@@ -1,14 +1,14 @@
 # citest_j0013_main_c375e2a74a5c - 状态
 
-<!-- METADATA:STATUS=Working,TASK=task_j0013_b_c375e2a74a5c,PR=https://github.com/chlxydl/intern_debug_repo/pull/268 -->
+<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_j0013_main_c375e2a74a5c |
-| Status | Working |
-| Current Task | task_j0013_b_c375e2a74a5c |
-| PR | https://github.com/chlxydl/intern_debug_repo/pull/268 |
+| Status | Idle |
+| Current Task |  |
+| PR | N/A |
 
 ## 最近进展
 
-- Session 1 Working checkpoint 完成：验证产物仍精确，PR #268 保持打开且未合并。
+- Session 2 完成合并收口：PR #268 已获授权并完成 squash merge，Worker 已恢复 Idle。
