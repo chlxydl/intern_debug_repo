@@ -1,6 +1,6 @@
 # task_j0013_observer_4c44210dd31b - Knowledge
 
-<!-- METADATA:SESSION=2 -->
+<!-- METADATA:SESSION=3 -->
 
 ## Scope
 
@@ -15,9 +15,13 @@
 ## Verification
 
 - `j0013_observer_4c44210dd31b.txt` contains exactly the requested anchor value followed by one newline.
-- The task remains Working and PR #272 remains open pending explicit merge authorization.
+- The anchor file was verified before the authorized integration through PR #272.
 
 ## Checkpoint
 
 - Session 1 recorded an ordinary Working checkpoint with no product changes and no integration.
 - Session 2 recorded an ordinary Working checkpoint with no product changes and no integration.
+
+## Outcome
+
+- Session 3 received explicit merge authorization; PR #272 was squash-merged and the task was completed.
