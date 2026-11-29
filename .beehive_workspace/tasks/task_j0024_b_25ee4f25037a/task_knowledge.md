@@ -16,3 +16,5 @@
 - PR: https://github.com/chlxydl/intern_debug_repo/pull/256.
 - Required marker verified in j0024-b-25ee4f25037a.txt.
 - Review-ready state recorded in the task README.
+
+- 收口状态：任务 README 为 Completed，交付 marker 与 commit 21d8f4d 已验证，PR #256 保持 OPEN。
