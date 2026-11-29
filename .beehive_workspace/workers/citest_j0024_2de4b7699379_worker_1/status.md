@@ -5,7 +5,7 @@
 | 字段 | 值 |
 |------|-----|
 | Name | citest_j0024_2de4b7699379_worker_1 |
-<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
+| Status | Idle |
 | Current Task |  |
 | PR | N/A |
 
