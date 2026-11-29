@@ -1,6 +1,6 @@
 # task_j0013_observer_c375e2a74a5c history
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## Definition
 
@@ -15,3 +15,8 @@
 
 - Added `j0013_observer_c375e2a74a5c.txt` and verified it as a regular non-symlink file with the exact 39-byte newline-terminated content.
 - Pushed the review-ready delivery to PR #266 without merge or other integration.
+
+## Session 1
+
+- Ran an ordinary Working checkpoint and revalidated the anchor as a regular non-symlink 39-byte file with exact newline-terminated content.
+- Confirmed PR #266 remains open and unmerged; no product or integration changes were made.
