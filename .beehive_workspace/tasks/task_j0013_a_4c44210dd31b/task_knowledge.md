@@ -1,6 +1,6 @@
 # 任务知识
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=2 -->
 
 业务改动：新增 `j0013_a_4c44210dd31b.txt`，内容精确为 `BEEHIVE_CI_J0013_ARTIFACT_A_4C44210DD31B`，不得包含额外字节。
 
@@ -11,3 +11,5 @@
 产物按现有 J0013 约定以文本行形式保存，即验证字符串后跟一个换行字节。
 
 Session 1 普通 Working checkpoint 复核完成；产物未变化，PR #273 继续开放等待评审。
+
+Session 2 获得明确合并许可；Pull Request #273 使用 squash merge 完成交付，Worker 返回 Idle。
