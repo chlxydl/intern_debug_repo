@@ -1,0 +1,12 @@
+# task_j0013_observer_4c44210dd31b - Knowledge
+
+<!-- METADATA:SESSION=0 -->
+
+## Scope
+
+- Create one exact-content observer anchor file on the dedicated task branch.
+- Keep the pull request open and do not integrate without later explicit authorization.
+
+## Execution
+
+- Branch: `citest_j0013_observer_4c44210dd31b/task_j0013_observer_4c44210dd31b`
