@@ -12,3 +12,4 @@
 ## 最近进展
 
 - 2026-11-29: Task accepted on its dedicated branch; PR #263 opened and verified OPEN.
+- 2026-11-29: Added the required observer anchor file and verified its exact contents on the task branch.
