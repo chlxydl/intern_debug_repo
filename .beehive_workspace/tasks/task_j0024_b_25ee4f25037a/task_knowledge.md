@@ -9,3 +9,10 @@
 - Acceptance branch: citest_j0024_25ee4f25037a_worker_2/task_j0024_b_25ee4f25037a.
 - PR: https://github.com/chlxydl/intern_debug_repo/pull/256.
 - Product scope remains only j0024-b-25ee4f25037a.txt.
+
+## Session 2
+
+- Delivery commit: 21d8f4d.
+- PR: https://github.com/chlxydl/intern_debug_repo/pull/256.
+- Required marker verified in j0024-b-25ee4f25037a.txt.
+- Review-ready state recorded in the task README.
