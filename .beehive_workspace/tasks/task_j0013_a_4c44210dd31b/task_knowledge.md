@@ -1,0 +1,7 @@
+# 任务知识
+
+<!-- METADATA:SESSION=0 -->
+
+业务改动：新增 `j0013_a_4c44210dd31b.txt`，内容精确为 `BEEHIVE_CI_J0013_ARTIFACT_A_4C44210DD31B`，不得包含额外字节。
+
+交付通过任务分支和保持开放的 Pull Request 提供评审；未经主管明确许可不得合并。
