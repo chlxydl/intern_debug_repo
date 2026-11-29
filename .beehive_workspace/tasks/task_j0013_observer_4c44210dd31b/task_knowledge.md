@@ -11,3 +11,8 @@
 
 - Branch: `citest_j0013_observer_4c44210dd31b/task_j0013_observer_4c44210dd31b`
 - Pull request: https://github.com/chlxydl/intern_debug_repo/pull/272
+
+## Verification
+
+- `j0013_observer_4c44210dd31b.txt` contains exactly the requested anchor value followed by one newline.
+- The task remains Working and PR #272 remains open pending explicit merge authorization.
