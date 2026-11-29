@@ -1,6 +1,6 @@
 # Task history
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 The task was created and assigned to `citest_j0013_main_c375e2a74a5c`.
 
@@ -13,3 +13,7 @@ The task was created and assigned to `citest_j0013_main_c375e2a74a5c`.
 
 - Added `j0013_b_c375e2a74a5c.txt` and verified it as a regular non-symlink file with the exact 41-byte newline-terminated content.
 - Pushed the review-ready delivery to PR #268 without merge or other integration.
+
+## Session 1
+
+- Completed an ordinary Working checkpoint; reverified the exact artifact and confirmed PR #268 remains open and unmerged.
