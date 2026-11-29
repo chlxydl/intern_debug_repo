@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-- 已创建任务分支并发布 Pull Request 261，等待实现和审查。
+- Session 1 已复核 Pull Request 261 保持 OPEN，远端交付提交和 marker 校验通过，交付可审查。
