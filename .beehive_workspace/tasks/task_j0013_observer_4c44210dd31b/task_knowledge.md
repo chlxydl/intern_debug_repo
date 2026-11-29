@@ -1,6 +1,6 @@
 # task_j0013_observer_4c44210dd31b - Knowledge
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=2 -->
 
 ## Scope
 
@@ -20,3 +20,4 @@
 ## Checkpoint
 
 - Session 1 recorded an ordinary Working checkpoint with no product changes and no integration.
+- Session 2 recorded an ordinary Working checkpoint with no product changes and no integration.
