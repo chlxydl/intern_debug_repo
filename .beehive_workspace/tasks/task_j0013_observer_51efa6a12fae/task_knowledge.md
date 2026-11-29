@@ -1,6 +1,6 @@
 # task_j0013_observer_51efa6a12fae - Knowledge
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=0 -->
 
 ## Constraints
 
