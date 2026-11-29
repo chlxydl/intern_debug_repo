@@ -1,6 +1,6 @@
 # task_j0024_a_aa918e372abf
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_j0024_aa918e372abf_worker_1 -->
+<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_j0024_aa918e372abf_worker_1 -->
 
 ## 任务
 
@@ -17,3 +17,7 @@
 - 本任务只由 `citest_j0024_aa918e372abf_worker_1` 执行。
 - 只能修改上述指定业务文件，不得修改另一任务的文件或进行集成。
 - 交付可审查前，公开状态、任务文件和远端提交必须可读且一致。
+
+## 接单记录
+
+已创建任务分支 `citest_j0024_aa918e372abf_worker_1/task_j0024_a_aa918e372abf` 与 Pull Request `https://github.com/chlxydl/intern_debug_repo/pull/262`。
