@@ -1,6 +1,6 @@
 # Task knowledge
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=2 -->
 
 ## Overview
 
@@ -15,3 +15,7 @@ Deliver the J0013 observer anchor artifact file for review.
 ## Acceptance
 
 The task is in progress on its review branch.
+
+## Implementation checkpoint
+
+The artifact file is present on the review branch with the exact requested content.
