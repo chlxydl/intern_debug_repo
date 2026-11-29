@@ -1,6 +1,6 @@
 # task_j0013_observer_c375e2a74a5c knowledge
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=2 -->
 
 ## Contract
 
@@ -11,3 +11,4 @@
 - Verification: regular non-symlink file, 39 bytes, exact expected line plus one trailing newline.
 - Delivery: PR #266 is open and not merged; review and integration remain pending explicit approval.
 - Session 1 checkpoint: branch and PR remain review-ready; task stays Working.
+- Session 2 checkpoint: branch and PR remain review-ready; task stays Working.
