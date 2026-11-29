@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-- Session 2 完成合并收口：PR #267 已获授权并完成 squash merge，Worker 已恢复 Idle。
+- Session 2 完成合并收口：PR #268 已获授权并完成 squash merge，Worker 已恢复 Idle。
