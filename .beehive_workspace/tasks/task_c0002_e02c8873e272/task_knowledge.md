@@ -1,6 +1,6 @@
 # Task knowledge
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=0 -->
 
 N/A: initial task definition.
 
