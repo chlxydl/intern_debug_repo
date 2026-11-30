@@ -1,6 +1,6 @@
 # citest_c0002_worker_74e4ffddc699 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR= -->
+<!-- METADATA:STATUS=Working,TASK=task_c0002_74e4ffddc699,PR=https://github.com/chlxydl/intern_debug_repo/pull/281 -->
 
 | 字段 | 值 |
 |------|-----|
