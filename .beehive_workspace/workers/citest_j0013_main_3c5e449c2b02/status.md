@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-- 2026-12-02：完成 Session 2 合并收口；PR #292 以 squash merge 集成产物与任务元数据，Worker 已返回 Idle。
+- 2026-12-02：完成 Session 2 合并收口；PR #293 以 squash merge 集成产物与任务元数据，Worker 已返回 Idle。
