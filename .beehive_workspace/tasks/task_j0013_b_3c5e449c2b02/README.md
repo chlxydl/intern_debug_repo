@@ -1,6 +1,6 @@
 # task_j0013_b_3c5e449c2b02
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_j0013_main_3c5e449c2b02 -->
+<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_j0013_main_3c5e449c2b02 -->
 
 ## Goal
 
