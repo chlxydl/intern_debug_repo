@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-- 2026-12-02：产物已按精确字节生成并验证；PR #292 保持 OPEN，等待 review。
+- 2026-12-02：完成 Session 1 Working checkpoint；产物字节、远端分支与 PR 状态复核通过，PR #292 保持 OPEN，等待 review。

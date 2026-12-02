@@ -1,6 +1,6 @@
 # task_j0013_a_3c5e449c2b02 - Knowledge
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## Scope
 
@@ -24,3 +24,7 @@
 - `j0013_a_3c5e449c2b02.txt` is a regular file with exactly 40 bytes and no trailing newline.
 - Byte comparison against the expected artifact and SHA-256 verification both passed.
 - SHA-256: `db915f615d2cd76ac1126ce81bdf584b40c44761809ad0058dca2fc433e98af3`.
+
+## Session 1
+
+- Ordinary Working checkpoint completed; the artifact, task branch, and open PR #292 remain unchanged and verified. No new product knowledge was added.
