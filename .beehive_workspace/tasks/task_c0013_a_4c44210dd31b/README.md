@@ -1,6 +1,6 @@
 # task_c0013_a_4c44210dd31b
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_c0013_main_4c44210dd31b -->
+<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_c0013_main_4c44210dd31b -->
 
 ## Task Description
 
