@@ -18,3 +18,9 @@
 - Branch: `citest_j0013_main_3c5e449c2b02/task_j0013_b_3c5e449c2b02`
 - Pull request: https://github.com/chlxydl/intern_debug_repo/pull/293
 - PR must remain open until explicit merge authorization.
+
+## Verification
+
+- `j0013_b_3c5e449c2b02.txt` is a regular file with exactly 40 bytes and no trailing newline.
+- Byte comparison against the expected artifact and SHA-256 verification both passed.
+- SHA-256: `163a055bb85bd91e530fdb2d9d2a29c2cd085a3c36d17b04102af30d7778e2b7`.
