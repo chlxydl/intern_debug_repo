@@ -1,12 +1,14 @@
 # citest_j0013_main_3c5e449c2b02 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR= -->
+<!-- METADATA:STATUS=Working,TASK=task_j0013_a_3c5e449c2b02,PR=https://github.com/chlxydl/intern_debug_repo/pull/292 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_j0013_main_3c5e449c2b02 |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_j0013_a_3c5e449c2b02 |
+| PR | https://github.com/chlxydl/intern_debug_repo/pull/292 |
 
 ## 最近进展
+
+- 2026-12-02：已接受任务并创建 PR #292；正在准备精确内容产物。
