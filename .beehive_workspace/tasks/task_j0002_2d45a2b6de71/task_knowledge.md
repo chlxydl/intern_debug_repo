@@ -1,5 +1,7 @@
 # Task knowledge
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
-N/A: initial task definition.
+The repository's documentation is maintained in the root README.md. The task branch and review PR are ready for the documentation paragraph and build check.
+
+Validation completed: `git diff --check` passed after the paragraph was added.
