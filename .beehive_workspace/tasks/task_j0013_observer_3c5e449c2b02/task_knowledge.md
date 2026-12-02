@@ -18,3 +18,8 @@
 - Branch: `citest_j0013_observer_3c5e449c2b02/task_j0013_observer_3c5e449c2b02`
 - Pull request: https://github.com/chlxydl/intern_debug_repo/pull/291
 - PR must remain open until explicit merge authorization.
+
+## Verification
+
+- `j0013_observer_3c5e449c2b02.txt` is a regular file with exactly 38 bytes and no trailing newline.
+- Byte comparison against the expected anchor and SHA-256 verification both passed.
