@@ -11,6 +11,6 @@
 
 ## 最近进展
 
-已接单并创建 PR #289；正在新增一段 README 文档交付说明，随后运行文档检查并提交到任务分支。
+已在 README 新增一个文档交付段落；`git diff --check` 已通过，Markdown 结构与链接未改动。交付提交至 PR #289 供审查，不自行合并；任务保持 InProgress，Worker 保持 Working，等待主管批准。
 
 ## 最近进展
