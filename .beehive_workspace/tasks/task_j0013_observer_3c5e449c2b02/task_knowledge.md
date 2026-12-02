@@ -12,3 +12,9 @@
 - Task: `task_j0013_observer_3c5e449c2b02`
 - File: `j0013_observer_3c5e449c2b02.txt`
 - Expected bytes: `BEEHIVE_CI_J0013_OBSERVER_3C5E449C2B02` without a trailing newline.
+
+## Execution
+
+- Branch: `citest_j0013_observer_3c5e449c2b02/task_j0013_observer_3c5e449c2b02`
+- Pull request: https://github.com/chlxydl/intern_debug_repo/pull/291
+- PR must remain open until explicit merge authorization.
