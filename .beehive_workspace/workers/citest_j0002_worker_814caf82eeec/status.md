@@ -1,13 +1,13 @@
 # citest_j0002_worker_814caf82eeec - 状态
 
-<!-- METADATA:STATUS=Working,TASK=task_j0002_814caf82eeec,PR=https://github.com/chlxydl/intern_debug_repo/pull/290 -->
+<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_j0002_worker_814caf82eeec |
-| Status | Working |
-| Current Task | task_j0002_814caf82eeec |
-| PR | https://github.com/chlxydl/intern_debug_repo/pull/290 |
+| Status | Idle |
+| Current Task |  |
+| PR | N/A |
 
 ## 最近进展
-- 已在 README 末尾新增文档段落，文档构建检查通过，等待评审。
+- task_j0002_814caf82eeec 已完成收口，PR #290 已获准合并；Worker 恢复 Idle。
