@@ -1,14 +1,14 @@
 # citest_j0013_main_3c5e449c2b02 - 状态
 
-<!-- METADATA:STATUS=Working,TASK=task_j0013_b_3c5e449c2b02,PR=https://github.com/chlxydl/intern_debug_repo/pull/293 -->
+<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_j0013_main_3c5e449c2b02 |
-| Status | Working |
-| Current Task | task_j0013_b_3c5e449c2b02 |
-| PR | https://github.com/chlxydl/intern_debug_repo/pull/293 |
+| Status | Idle |
+| Current Task |  |
+| PR | N/A |
 
 ## 最近进展
 
-- 2026-12-02：完成 Session 1 Working checkpoint；产物字节、远端分支与 PR 状态复核通过，PR #293 保持 OPEN，等待 review。
+- 2026-12-02：完成 Session 2 合并收口；PR #293 以 squash merge 集成产物与任务元数据，Worker 已返回 Idle。

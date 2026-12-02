@@ -1,6 +1,6 @@
 # task_j0013_b_3c5e449c2b02 - Knowledge
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=2 -->
 
 ## Scope
 
@@ -28,3 +28,9 @@
 ## Session 1
 
 - Ordinary Working checkpoint completed; the artifact, task branch, and open PR #293 remain unchanged and verified. No new product knowledge was added.
+
+## Session 2
+
+- Explicit merge authorization received for task `task_j0013_b_3c5e449c2b02`.
+- Squash merge of PR #293 integrates the exact 40-byte artifact and the Completed/Idle handoff metadata into `master`.
+- No additional product knowledge beyond the exact-content artifact was required.
