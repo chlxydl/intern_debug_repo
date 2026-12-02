@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-- 2026-12-02：完成 Session 1 Working checkpoint；anchor 文件保持精确字节，PR #291 保持 OPEN，等待 review。
+- 2026-12-02：完成 Session 2 Working checkpoint；anchor 文件保持精确字节，PR #291 保持 OPEN，等待 review。
