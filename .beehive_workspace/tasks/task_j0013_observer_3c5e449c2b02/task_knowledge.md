@@ -1,6 +1,6 @@
 # task_j0013_observer_3c5e449c2b02 - Knowledge
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## Scope
 
@@ -23,3 +23,4 @@
 
 - `j0013_observer_3c5e449c2b02.txt` is a regular file with exactly 38 bytes and no trailing newline.
 - Byte comparison against the expected anchor and SHA-256 verification both passed.
+- Session 1 checkpoint confirmed no product changes and kept the pull request open for review.
