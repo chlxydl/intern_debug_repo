@@ -1,14 +1,14 @@
 # citest_c0002_worker_7ca0f31e6664 - 状态
 
-<!-- METADATA:STATUS=Working,TASK=task_c0002_7ca0f31e6664,PR=https://github.com/chlxydl/intern_debug_repo/pull/304 -->
+<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0002_worker_7ca0f31e6664 |
-| Status | Working |
-| Current Task | task_c0002_7ca0f31e6664 |
-| PR | https://github.com/chlxydl/intern_debug_repo/pull/304 |
+| Status | Idle |
+| Current Task |  |
+| PR | N/A |
 
 ## 最近进展
 
-已在 README 末尾新增 `c0002_7ca0f31e6664` 文档段落。`git diff --check` 退出码为 0；结构检查确认仅追加一个正文段落，未改变既有标题层级、列表格式或链接目标。交付准备在 PR #304 保持开放，等待评审，不自行合并。
+Session 1 收到明确集成授权。PR #304 独立审查未发现问题，文档构建检查 `c0002_7ca0f31e6664` 已通过。任务收口已将状态恢复为 Idle、任务与 PR 字段清空，可接受下一项工作。
