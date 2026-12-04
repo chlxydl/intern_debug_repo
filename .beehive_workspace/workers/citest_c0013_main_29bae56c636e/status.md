@@ -1,16 +1,15 @@
 # citest_c0013_main_29bae56c636e - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
+<!-- METADATA:STATUS=Working,TASK=task_c0013_b_29bae56c636e,PR=https://github.com/chlxydl/intern_debug_repo/pull/300 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0013_main_29bae56c636e |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_c0013_b_29bae56c636e |
+| PR | https://github.com/chlxydl/intern_debug_repo/pull/300 |
 
 ## 最近进展
 
-- 已审查 task_c0013_a_29bae56c636e 的任务身份、PR 差异与业务标记精确内容。
-- 收到主管明确集成授权，按 PR #299 squash 合并流程完成任务交接。
-- 任务已收口，当前 Idle，可以接收新工作。
+- 已发布 B 任务定义并创建评审 PR #300，Session 保持 0。
+- 下一步：创建并精确校验业务标记文件，推送完整交付供审查，停止在集成之前。
