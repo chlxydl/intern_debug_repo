@@ -1,6 +1,6 @@
 # 任务历史日志
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## 2026-12-04 创建任务
 
@@ -18,3 +18,8 @@
 - 已创建 c0013_observer_29bae56c636e.txt，并通过字节级精确内容校验。
 - 业务提交：1b0885d82ad65835bffe0dca91d71bfe796429cc。
 - 交付状态：等待 PR 评审，未执行集成或合并。
+
+## 2026-12-04 Session 1 _checkpoint
+
+- 检查任务分支与远端同步，PR #296 保持 OPEN。
+- 保持任务 Working，不变更业务交付，不执行合并或关闭。
