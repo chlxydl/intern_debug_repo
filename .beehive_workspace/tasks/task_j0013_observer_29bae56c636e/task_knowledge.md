@@ -1,0 +1,10 @@
+# task_j0013_observer_29bae56c636e - Knowledge
+
+<!-- METADATA:SESSION=0 -->
+
+## Constraints
+
+- Use the exact task directory and branch name derived from `task_j0013_observer_29bae56c636e`.
+- Add only the requested observer anchor file as the product change.
+- The anchor file content must match the required value byte-for-byte, including a single trailing newline.
+- Keep the task Working and the pull request open until explicit merge authorization.
