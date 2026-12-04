@@ -14,3 +14,9 @@
 ## 验证
 
 验证文件存在且内容正确。
+
+## 交付状态
+
+- 已创建并通过字节级精确内容校验：c0013_observer_29bae56c636e.txt
+- PR：https://github.com/chlxydl/intern_debug_repo/pull/296
+- 状态：等待评审，未执行合并。
