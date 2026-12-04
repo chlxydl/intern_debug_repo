@@ -1,6 +1,6 @@
 # Task knowledge
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 - Create the business file with the file-writing tool and verify its exact bytes.
 - Commit product and task-state changes only to the designated task branch.

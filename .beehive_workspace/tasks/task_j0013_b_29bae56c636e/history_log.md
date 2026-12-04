@@ -1,6 +1,6 @@
 # Task history
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## 2026-12-04 Task creation
 
@@ -19,3 +19,8 @@
 - Created `j0013_b_29bae56c636e.txt` and verified its exact marker line.
 - Business commit: `f233e82969bf5e5d855d08e5a04f86fb2e02f401`.
 - PR #303 is open for review; no merge or integration was performed.
+
+## 2026-12-04 Session 1 Working checkpoint
+
+- Revalidated the business artifact and task branch state.
+- PR #303 remains OPEN and unmerged; the task remains Working.
