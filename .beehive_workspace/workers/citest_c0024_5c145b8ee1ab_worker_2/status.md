@@ -1,14 +1,14 @@
 # citest_c0024_5c145b8ee1ab_worker_2 - 状态
 
-<!-- METADATA:STATUS=Working,TASK=task_c0024_b_5c145b8ee1ab,PR=https://github.com/chlxydl/intern_debug_repo/pull/298 -->
+<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0024_5c145b8ee1ab_worker_2 |
-| Status | Working |
-| Current Task | task_c0024_b_5c145b8ee1ab |
-| PR | https://github.com/chlxydl/intern_debug_repo/pull/298 |
+| Status | Idle |
+| Current Task |  |
+| PR | N/A |
 
 ## 最近进展
 
-已接受 task_c0024_b_5c145b8ee1ab，创建指定任务分支及 OPEN PR #298；已交付唯一业务文件 c0024-b-5c145b8ee1ab.txt，等待 review；不执行 merge、关闭或 Idle 转换。
+Task B 已获 after-A merged closeout 授权；A PR #297 的 mergeCommit 与 A 标记均已核对，B PR #298 对当前 master 为 MERGEABLE/CLEAN。已提交 task Completed、Worker Idle 的 closeout metadata；B 业务文件及标记保持原样，未整合其他交付。
