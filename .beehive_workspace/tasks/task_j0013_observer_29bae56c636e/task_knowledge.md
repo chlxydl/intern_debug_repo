@@ -1,6 +1,6 @@
 # task_j0013_observer_29bae56c636e - Knowledge
 
-<!-- METADATA:SESSION=2 -->
+<!-- METADATA:SESSION=3 -->
 
 ## Constraints
 
@@ -19,3 +19,7 @@
 
 - Session 1: Ordinary Working checkpoint confirmed the branch, file content, and open PR remained unchanged.
 - Session 2: Ordinary Working checkpoint confirmed the branch, file content, and open PR remained unchanged.
+
+## Integration
+
+- Session 3: Explicit merge authorization received; PR #301 was squash-merged into `master` and the task was completed.

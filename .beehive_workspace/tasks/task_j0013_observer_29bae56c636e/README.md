@@ -1,6 +1,6 @@
 # task_j0013_observer_29bae56c636e
 
-<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_j0013_observer_29bae56c636e -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_j0013_observer_29bae56c636e -->
 
 ## Goal
 
@@ -15,5 +15,5 @@ Add `j0013_observer_29bae56c636e.txt` at the repository root with the required o
 ## Delivery
 
 - `j0013_observer_29bae56c636e.txt` added and verified at 39 bytes with a single trailing newline.
-- Pull request: https://github.com/chlxydl/intern_debug_repo/pull/301 (OPEN, ready for review)
-- Integration not performed; awaiting explicit merge authorization.
+- Pull request: https://github.com/chlxydl/intern_debug_repo/pull/301
+- Explicit merge authorization received; delivery integrated into `master` via squash merge and task completed.
