@@ -1,6 +1,6 @@
 # task_j0013_observer_29bae56c636e - Knowledge
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## Constraints
 
@@ -14,3 +14,7 @@
 
 - `j0013_observer_29bae56c636e.txt` contains the required 38-character anchor plus one newline (39 bytes).
 - Delivery is available for review in PR #301; integration has not been performed.
+
+## Checkpoints
+
+- Session 1: Ordinary Working checkpoint confirmed the branch, file content, and open PR remained unchanged.
