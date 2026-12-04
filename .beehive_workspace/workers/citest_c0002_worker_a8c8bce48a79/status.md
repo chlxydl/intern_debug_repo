@@ -1,12 +1,13 @@
 # citest_c0002_worker_a8c8bce48a79 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR= -->
+<!-- METADATA:STATUS=Working,TASK=task_c0002_a8c8bce48a79,PR=https://github.com/chlxydl/intern_debug_repo/pull/306 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0002_worker_a8c8bce48a79 |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_c0002_a8c8bce48a79 |
+| PR | https://github.com/chlxydl/intern_debug_repo/pull/306 |
 
 ## 最近进展
+已创建任务分支及 PR #306，准备新增 README 文档段落并运行文档构建检查。
