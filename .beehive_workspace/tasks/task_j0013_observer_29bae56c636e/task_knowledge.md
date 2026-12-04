@@ -8,3 +8,4 @@
 - Add only the requested observer anchor file as the product change.
 - The anchor file content must match the required value byte-for-byte, including a single trailing newline.
 - Keep the task Working and the pull request open until explicit merge authorization.
+- Pull request: https://github.com/chlxydl/intern_debug_repo/pull/301
