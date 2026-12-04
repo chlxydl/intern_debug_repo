@@ -1,6 +1,6 @@
 # 任务知识
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 - 业务文件必须使用文件写入工具创建，内容精确为 BEEHIVE_CI_C0013_ARTIFACT_A_29BAE56C636E。
 - 仅在任务分支提交产品文件和任务状态文件，不得直接推送产品改动到 master。
