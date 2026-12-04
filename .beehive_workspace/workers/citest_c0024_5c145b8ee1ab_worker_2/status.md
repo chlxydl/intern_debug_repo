@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-已接受 task_c0024_b_5c145b8ee1ab，创建指定任务分支及 OPEN PR #298；按范围交付独立 B 业务标记，等待 review，不执行 merge 或关闭。
+已接受 task_c0024_b_5c145b8ee1ab，创建指定任务分支及 OPEN PR #298；已交付唯一业务文件 c0024-b-5c145b8ee1ab.txt，等待 review；不执行 merge、关闭或 Idle 转换。
