@@ -1,14 +1,14 @@
 # citest_c0013_main_efa599a100fb - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
+<!-- METADATA:STATUS=Working,TASK=task_c0013_b_efa599a100fb,PR=https://github.com/chlxydl/intern_debug_repo/pull/309 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0013_main_efa599a100fb |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_c0013_b_efa599a100fb |
+| PR | https://github.com/chlxydl/intern_debug_repo/pull/309 |
 
 ## 最近进展
 
-Completed handoff for task_c0013_a_efa599a100fb; PR #308 approved by supervisor for integration.
+Accepted task_c0013_b_efa599a100fb; review PR #309 is open.
