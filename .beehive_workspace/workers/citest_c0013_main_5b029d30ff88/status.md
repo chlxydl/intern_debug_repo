@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-2026-12-05：已创建并接单 task_c0013_b_5b029d30ff88，PR #312 已创建，准备实现 cycle b artifact。
+2026-12-05：C0013 cycle b artifact 已创建并提交；PR #312 开放，等待 review，尚未 merge。
