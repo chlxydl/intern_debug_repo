@@ -1,6 +1,6 @@
 # task_c0013_observer_5b029d30ff88 - 任务知识
 
-<!-- METADATA:SESSION=2 -->
+<!-- METADATA:SESSION=3 -->
 
 - 业务文件为 `c0013_observer_5b029d30ff88.txt`。
 - 文件内容仅为 `BEEHIVE_CI_C0013_OBSERVER_5B029D30FF88`。

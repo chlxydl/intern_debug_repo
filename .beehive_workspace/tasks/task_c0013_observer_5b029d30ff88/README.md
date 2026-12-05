@@ -1,6 +1,6 @@
 # task_c0013_observer_5b029d30ff88
 
-<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_c0013_observer_5b029d30ff88 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_c0013_observer_5b029d30ff88 -->
 
 ## 目标
 新增根目录文件 `c0013_observer_5b029d30ff88.txt`，内容仅为 `BEEHIVE_CI_C0013_OBSERVER_5B029D30FF88`。
