@@ -1,0 +1,13 @@
+# Task Knowledge
+
+<!-- METADATA:SESSION=0 -->
+
+## Overview
+
+C0013 cycle a task to deliver artifact file containing BEEHIVE_CI_C0013_ARTIFACT_A_5B029D30FF88.
+
+## Key Points
+
+- Artifact file name: c0013_a_5b029d30ff88.txt
+- Required content: exactly BEEHIVE_CI_C0013_ARTIFACT_A_5B029D30FF88
+- Stop before integration: delivery must go through review first
