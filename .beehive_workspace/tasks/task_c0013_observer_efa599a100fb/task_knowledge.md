@@ -4,4 +4,4 @@
 
 ## Implementation Notes
 
-Create a file containing a specific identifier string.
+Create a file containing a specific identifier string. Verify the exact filename and content before committing.
