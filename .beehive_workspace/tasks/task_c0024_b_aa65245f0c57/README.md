@@ -1,6 +1,6 @@
 # task_c0024_b_aa65245f0c57
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_c0024_aa65245f0c57_worker_2 -->
+<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_c0024_aa65245f0c57_worker_2 -->
 
 ## 目标
 从共享业务基线 master 4214ff549428c240c392b2e4ec7335b312f49b6e 独立完成 B 业务目标。
