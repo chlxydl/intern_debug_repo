@@ -1,6 +1,6 @@
 # task_c0024_b_16041ce41575
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_c0024_16041ce41575_worker_2 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_c0024_16041ce41575_worker_2 -->
 
 ## 指定执行人
 
