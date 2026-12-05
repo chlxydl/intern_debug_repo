@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-2026-12-05：C0013 cycle a artifact 已创建并提交；PR #311 开放，等待 review，尚未 merge。
+2026-12-05：完成 Session 1 Working checkpoint，执行已授权的 Stop-hook 格式探针；PR #311 保持 OPEN，任务保持 Working，未集成。
