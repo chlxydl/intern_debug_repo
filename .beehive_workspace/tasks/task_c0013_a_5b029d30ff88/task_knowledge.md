@@ -17,3 +17,5 @@ C0013 cycle a task to deliver artifact file containing BEEHIVE_CI_C0013_ARTIFACT
 - Review PR: https://github.com/chlxydl/intern_debug_repo/pull/311
 - Task branch: citest_c0013_main_5b029d30ff88/task_c0013_a_5b029d30ff88
 - Acceptance Session: 0
+- Artifact verification: c0013_a_5b029d30ff88.txt contains exactly the required content plus its terminating newline.
+- Integration status: not merged; waiting for review.
