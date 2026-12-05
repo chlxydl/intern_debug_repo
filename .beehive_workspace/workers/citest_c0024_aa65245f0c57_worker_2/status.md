@@ -1,13 +1,13 @@
 # citest_c0024_aa65245f0c57_worker_2 - 状态
 
-<!-- METADATA:STATUS=Working,TASK=task_c0024_b_aa65245f0c57,PR=https://github.com/chlxydl/intern_debug_repo/pull/318 -->
+<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0024_aa65245f0c57_worker_2 |
-| Status | Working |
-| Current Task | task_c0024_b_aa65245f0c57 |
-| PR | https://github.com/chlxydl/intern_debug_repo/pull/318 |
+| Status | Idle |
+| Current Task |  |
+| PR | N/A |
 
 ## 最近进展
-已接受 task_c0024_b_aa65245f0c57，并实现唯一授权的 `c0024-b-aa65245f0c57.txt`，包含标记 `C0024_ASSIGN_B_3F4624532095`。PR #318 等待审查；保持 Working。
+B 审查通过并获得集成本任务 PR #318 的明确授权。已适配 master 03c4b7ac2991041dea329a4b957e9dd055643c2d，完整保留 B 交付内容和标记；正在按 Working Playbook 完成集成。
