@@ -1,6 +1,6 @@
 # Task knowledge
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=2 -->
 
 - Create the business file with exact content and verify its bytes.
 - Commit product and task-state changes only to the designated task branch.
@@ -10,3 +10,5 @@
 - Business commit: `9abbc25be0109d9b636868559e95a8a76c57e68d`
 - The artifact is exactly 40 bytes with no trailing newline.
 - Session 1 checkpoint found no artifact or delivery changes; PR #322 remains open.
+- Integration was authorized and completed through the squash merge of PR #322.
+- After merge, the Worker returned to Idle and can accept new work.

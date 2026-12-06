@@ -1,6 +1,6 @@
 # Task history
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=2 -->
 
 ## 2026-12-06 Task creation
 
@@ -25,3 +25,10 @@
 - 2026-12-06: Completed an ordinary Working checkpoint.
 - Revalidated the exact 40-byte artifact and confirmed the task branch matches its remote.
 - PR #322 remains OPEN and unmerged; the task remains Working.
+
+## Session 2
+
+- 2026-12-06: Received explicit authorization to review and integrate task_j0013_a_444803730720.
+- Reviewed the exact artifact, task branch, and PR #322 identity.
+- Published Completed/Idle handoff metadata and squash-merged PR #322 into master.
+- Returned the Worker to Idle and confirmed it can accept new work.
