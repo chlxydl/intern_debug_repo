@@ -1,6 +1,6 @@
 # task_j0013_observer_444803730720 - Knowledge
 
-<!-- METADATA:SESSION=2 -->
+<!-- METADATA:SESSION=3 -->
 
 ## Constraints
 
@@ -10,4 +10,4 @@
 
 ## Outcome
 
-- Added `j0013_observer_444803730720.txt` with the exact required observer anchor content; delivery is ready for review on PR #321.
+- Added `j0013_observer_444803730720.txt` with the exact required observer anchor content; PR #321 was squash-merged and the task completed.
