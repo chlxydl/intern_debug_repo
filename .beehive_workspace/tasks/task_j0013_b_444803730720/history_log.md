@@ -1,6 +1,6 @@
 # Task history
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## 2026-12-06 Task creation
 
@@ -19,3 +19,9 @@
 - Created `j0013_b_444803730720.txt` and verified its exact 40-byte marker.
 - Business commit: `e833d554121d71349191a061e6da29b63e55397d`.
 - PR #323 is open for review; no merge or integration was performed.
+
+## Session 1
+
+- 2026-12-06: Completed an ordinary Working checkpoint.
+- Revalidated the exact 40-byte artifact and confirmed the task branch matches its remote.
+- PR #323 remains OPEN and unmerged; the task remains Working.
