@@ -1,6 +1,6 @@
 # task_j0013_b_444803730720
 
-<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_j0013_main_444803730720 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_j0013_main_444803730720 -->
 
 ## Task
 
@@ -20,4 +20,5 @@ Verify the file exists and its content matches exactly. Publish through a task-b
 - Artifact: `j0013_b_444803730720.txt`
 - Business commit: `e833d554121d71349191a061e6da29b63e55397d`
 - Review PR: https://github.com/chlxydl/intern_debug_repo/pull/323
-- Ready for review; no merge or integration performed.
+- Review completed and integration authorized through PR #323 by squash merge.
+- Task handoff completed; the Worker has returned to Idle.
