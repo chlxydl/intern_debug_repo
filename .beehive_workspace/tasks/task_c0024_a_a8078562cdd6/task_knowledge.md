@@ -1,6 +1,6 @@
 # task_c0024_a_a8078562cdd6 knowledge
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 - Exact owner: citest_c0024_a8078562cdd6_worker_1.
 - Shared business baseline: master 4c154c2fe3fa5c3e3c67b07cc3ce58f1c8e3d1e8; branch independently from the current business master, not from B's implementation branch.
