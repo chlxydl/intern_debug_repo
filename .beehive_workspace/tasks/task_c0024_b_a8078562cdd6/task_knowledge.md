@@ -11,3 +11,5 @@
 - Acceptance context: origin/master and task publication commit are 2c1c4e6e6eea7cf0e13703fcade84ebb5fd5e61e; existing business baseline is 4c154c2fe3fa5c3e3c67b07cc3ce58f1c8e3d1e8.
 - PR https://github.com/chlxydl/intern_debug_repo/pull/320 verified pre-acceptance as OPEN, head citest_c0024_a8078562cdd6_worker_2/task_c0024_b_a8078562cdd6, base master.
 - Acceptance preserves history_log.md and task_knowledge.md at METADATA:SESSION=0; no task definitions or other worker status were recreated or modified.
+- Delivery content: sole business file `c0024-b-a8078562cdd6.txt` contains exactly `C0024_ASSIGN_B_D21F26DEC8C6` followed by a newline.
+- Delivery is reviewed through the existing PR #320 only; no merge, task closure, idle transition, or default-branch mutation is authorized.
