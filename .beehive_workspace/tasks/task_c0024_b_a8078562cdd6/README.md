@@ -1,6 +1,6 @@
 # task_c0024_b_a8078562cdd6
 
-<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_c0024_a8078562cdd6_worker_2 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_c0024_a8078562cdd6_worker_2 -->
 
 ## 目标
 从共享业务基线 master 4c154c2fe3fa5c3e3c67b07cc3ce58f1c8e3d1e8 独立完成 B 业务目标。
@@ -19,3 +19,8 @@
 ## 交付进展
 - 2026-12-06：通过 PR https://github.com/chlxydl/intern_debug_repo/pull/320 提交指定业务文件供审查，文件内容为 `C0024_ASSIGN_B_D21F26DEC8C6`。
 - 业务改动范围仅限 `c0024-b-a8078562cdd6.txt`；任务和 Worker 继续分别保持 InProgress 与 Working，等待后续明确授权。
+
+## 合并收口（Session 1）
+- 2026-12-06：获得明确授权审查并集成自身 PR #320；已独立核验 A 的 PR #319 为 MERGED，当前 master 为 012bb33fd1dbe3b3d89e95fb194d4ad193d90e1c。
+- 本任务远端 HEAD 为 3aa0b482ff12ed77dcad50fbf2c08f47a21298a3，PR #320 为 OPEN、base=master、MERGEABLE、CLEAN；无需适配，保持既有分支与内容。
+- 按 Playbook 将任务改为 Completed、Worker 改为 Idle，发布本分支的最后收口元数据，并在最终复核后 squash merge PR #320；不删除远端任务分支，不处理其它交付。
