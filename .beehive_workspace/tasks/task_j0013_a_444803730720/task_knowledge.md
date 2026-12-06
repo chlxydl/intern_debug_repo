@@ -7,3 +7,5 @@
 - Delivery is ready for review only after the hosted Pull Request and pushed task branch are verified; do not merge.
 - Execution branch: `citest_j0013_main_444803730720/task_j0013_a_444803730720`.
 - Review PR: https://github.com/chlxydl/intern_debug_repo/pull/322
+- Business commit: `9abbc25be0109d9b636868559e95a8a76c57e68d`
+- The artifact is exactly 40 bytes with no trailing newline.
