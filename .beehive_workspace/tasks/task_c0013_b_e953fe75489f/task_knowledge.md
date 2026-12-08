@@ -1,0 +1,13 @@
+# Task Knowledge
+
+<!-- METADATA:SESSION=0 -->
+
+## Overview
+
+C0013 cycle b task to deliver the specified artifact for review.
+
+## Key Points
+
+- Keep the artifact file and its content exact.
+- Use a dedicated task branch and a GitHub Pull Request.
+- Stop before integration and await review.
