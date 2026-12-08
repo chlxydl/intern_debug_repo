@@ -4,4 +4,4 @@
 
 ## Implementation Notes
 
-Create the requested file with its exact filename and identifier content. Deliver it through the task branch and an open pull request, stopping before integration.
+Create c0013_observer_e953fe75489f.txt with exactly BEEHIVE_CI_C0013_OBSERVER_E953FE75489F. Verify the byte-exact content, keep the delivery on the task branch, and use open PR #328 for review without integration.
