@@ -10,3 +10,6 @@
 - Review criteria: a new commit advanced the remote task-branch HEAD, and its PR is OPEN with base `master`.
 - Delivery must be reported by Peer; Working may remain after delivery until merge or task closure.
 - No integration, merge, closeout or modification of B/other business files is authorized.
+- Accepted on 2026-12-08 with task status InProgress and Worker status Working; PR #327 is OPEN with base `master`.
+- Acceptance leaves both history and knowledge metadata at Session 0.
+- Delivery must be verified using the remote task-branch HEAD, the A file token, and a business-path diff against baseline b0d2cbe57881725e79287dcb39753871b1cc952a.
