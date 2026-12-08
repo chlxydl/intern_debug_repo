@@ -1,6 +1,9 @@
 # task_c0013_a_1656da37c6f1 - 任务知识
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
+
+## Session 1 检查点
+- 普通 Working checkpoint 已完成；无新增业务改动，任务与 PR 保持待审查状态。
 
 ## 已知约束
 - 唯一业务改动是仓库根目录的指定文本文件；内容必须逐字匹配任务要求。
