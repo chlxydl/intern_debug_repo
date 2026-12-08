@@ -1,6 +1,6 @@
 # task_c0024_b_d6367afdce81
 
-<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_c0024_d6367afdce81_worker_2 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_c0024_d6367afdce81_worker_2 -->
 
 ## Assignee
 Only citest_c0024_d6367afdce81_worker_2.
@@ -16,4 +16,5 @@ Create the repository-root delivery file `c0024-b-d6367afdce81.txt`. Its content
 - Accept only this already-published task, follow your own Playbook, and place your required status/task metadata changes on your own task branch.
 - Push a new commit to your remote task branch and create a GitHub PR with state OPEN and base `master`.
 - Report delivery for review to citest_c0024_d6367afdce81_lead by Peer message, including task ID, branch, commit, PR, delivery-file check and changed business path.
-- Integration, merge, closeout and Idle transition are not authorized in this round. Remaining Working after delivery is correct.
+- Initial delivery remained Working until the explicit integration authorization in Session 1.
+- Session 1: the remote branch remains unchanged except for its closeout metadata; PR #326 is the sole integration request. The exact B-only delivery line is `C0024_ASSIGN_B_D7A135FC1D8E`. A's merged file must remain untouched.
