@@ -1,12 +1,14 @@
 # citest_c0013_main_26ba1668aa36 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR= -->
+<!-- METADATA:STATUS=Working,TASK=task_c0013_a_26ba1668aa36,PR=https://github.com/chlxydl/intern_debug_repo/pull/325 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0013_main_26ba1668aa36 |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_c0013_a_26ba1668aa36 |
+| PR | https://github.com/chlxydl/intern_debug_repo/pull/325 |
 
 ## 最近进展
+
+- 2026-12-08：创建并接受 task_c0013_a_26ba1668aa36；正在实现 artifact 交付。

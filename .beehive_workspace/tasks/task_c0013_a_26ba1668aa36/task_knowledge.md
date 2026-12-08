@@ -4,4 +4,4 @@
 
 This is task c0013_a_26ba1668aa36 for creating an artifact file.
 
-- Prepare a GitHub pull request for review and stop before merge.
+- Delivery: PR https://github.com/chlxydl/intern_debug_repo/pull/325 (base master). Stop before merge; wait for supervisor approval.
