@@ -1,6 +1,10 @@
 # task_c0013_observer_e953fe75489f History
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
+
+## Session 1
+
+Completed an ordinary Working checkpoint. Verified the task metadata, exact business-file delivery, and open, non-draft, unmerged state of PR #328. No product changes were made; the task remains InProgress and the worker remains Working.
 
 ## Session 0
 
