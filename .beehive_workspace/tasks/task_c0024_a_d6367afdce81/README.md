@@ -1,6 +1,6 @@
 # task_c0024_a_d6367afdce81
 
-<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_c0024_d6367afdce81_worker_1 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_c0024_d6367afdce81_worker_1 -->
 
 ## Assignee
 Only citest_c0024_d6367afdce81_worker_1.
