@@ -11,3 +11,5 @@ C0013 cycle b task to deliver the specified artifact for review.
 - Keep the artifact file and its content exact.
 - Use a dedicated task branch and a GitHub Pull Request.
 - Stop before integration and await review.
+- Task branch: citest_c0013_main_e953fe75489f/task_c0013_b_e953fe75489f.
+- Review PR: https://github.com/chlxydl/intern_debug_repo/pull/330.
