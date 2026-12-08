@@ -1,12 +1,13 @@
 # citest_c0013_main_1656da37c6f1 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR= -->
+<!-- METADATA:STATUS=Working,TASK=task_c0013_a_1656da37c6f1,PR=https://github.com/chlxydl/intern_debug_repo/pull/332 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0013_main_1656da37c6f1 |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_c0013_a_1656da37c6f1 |
+| PR | https://github.com/chlxydl/intern_debug_repo/pull/332 |
 
 ## 最近进展
+- 已创建任务、分支和 PR #332，正在实现指定交付文件。
