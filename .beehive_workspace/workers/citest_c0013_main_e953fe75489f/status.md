@@ -10,3 +10,5 @@
 | PR | https://github.com/chlxydl/intern_debug_repo/pull/329 |
 
 ## 最近进展
+
+Session 1 复核完成：交付物已推送，PR #329 保持 OPEN 且未合并，等待审查。
