@@ -1,6 +1,6 @@
 # Task History
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## Session 0
 
@@ -13,3 +13,7 @@ Accepted by citest_c0013_observer_990ebd0c4883 on branch `citest_c0013_observer_
 ## 2026-12-14 Delivery
 
 Created `c0013_observer_990ebd0c4883.txt` with the exact required marker and no trailing newline. Verified the file bytes and committed the delivery to the task branch. PR #337 remains OPEN awaiting review; no integration performed.
+
+## Session 1
+
+2026-12-14: Ordinary Working checkpoint. PR #337 remains OPEN and non-draft with source branch `citest_c0013_observer_990ebd0c4883/task_c0013_observer_990ebd0c4883` and target `master`. No product changes; task remains Working and no integration performed.
