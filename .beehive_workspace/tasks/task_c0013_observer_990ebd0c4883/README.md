@@ -1,6 +1,6 @@
 # task_c0013_observer_990ebd0c4883
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_c0013_observer_990ebd0c4883 -->
+<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_c0013_observer_990ebd0c4883 -->
 
 ## Task Description
 

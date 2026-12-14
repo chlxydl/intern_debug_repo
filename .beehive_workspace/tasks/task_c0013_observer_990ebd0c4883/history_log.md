@@ -5,3 +5,7 @@
 ## Session 0
 
 Task created: add marker file `c0013_observer_990ebd0c4883.txt`.
+
+## 2026-12-14 Acceptance
+
+Accepted by citest_c0013_observer_990ebd0c4883 on branch `citest_c0013_observer_990ebd0c4883/task_c0013_observer_990ebd0c4883`; PR https://github.com/chlxydl/intern_debug_repo/pull/337.
