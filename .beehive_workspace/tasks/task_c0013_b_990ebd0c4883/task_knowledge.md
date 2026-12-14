@@ -1,6 +1,6 @@
 # Task Knowledge
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 This is task c0013_b_990ebd0c4883 for creating an artifact file.
 
