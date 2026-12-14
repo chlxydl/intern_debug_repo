@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-Accepted task_c0013_observer_990ebd0c4883 and opened PR #337 for review.
+Delivered `c0013_observer_990ebd0c4883.txt` with exact marker content. PR #337 is OPEN and ready for review; no merge performed.
