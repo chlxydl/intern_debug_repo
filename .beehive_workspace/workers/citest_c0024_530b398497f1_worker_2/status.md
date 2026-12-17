@@ -1,14 +1,14 @@
 # citest_c0024_530b398497f1_worker_2 - 状态
 
-<!-- METADATA:STATUS=Working,TASK=task_c0024_b_530b398497f1,PR=https://github.com/chlxydl/intern_debug_repo/pull/341 -->
+<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0024_530b398497f1_worker_2 |
-| Status | Working |
-| Current Task | task_c0024_b_530b398497f1 |
-| PR | https://github.com/chlxydl/intern_debug_repo/pull/341 |
+| Status | Idle |
+| Current Task |  |
+| PR | N/A |
 
 ## 最近进展
 
-已接受 task_c0024_b_530b398497f1，并创建 base=master 的 OPEN PR #341，等待独立 B 业务交付提交。
+任务 B 已通过 Lead 审查并获得集成授权；Session 1 收口元数据提交到原任务分支，Worker 回到 Idle。
